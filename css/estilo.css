@@ -1,0 +1,124 @@
+@font-face {
+    font-family: "neue_bold";
+    src: url("../font/Neue_Montreal/NeueMontreal-Bold.otf") format("opentype");
+
+}
+
+@font-face {
+    font-family: "neue_light";
+    src: url("../font/Neue_Montreal/NeueMontreal-Light.otf") format("opentype");
+
+}
+
+@font-face {
+    font-family: "intro_rust";
+    src: url("../font/intro_rust/IntroRust.otf") format("opentype");
+}
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+#fundo{
+    background-image: 
+    linear-gradient(rgba(238,177,154,0.6), rgba(253, 100, 45, 0.4)),
+    url("../img/fundo.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    height: 100vh;
+}
+
+.fundo2{
+    background-color:#fffee4;
+}
+
+.caixa{
+    width: 870px !important;
+}
+
+.font_neue_bold{
+    font-family: "neue_bold";
+}
+
+.font_neue_light{
+    font-family: "neue_light";
+}
+
+.font_intro_rust{
+    font-family: "intro_rust";
+}
+
+.btn_redondo{
+    width: 350px;
+    margin: 50px auto;
+    border-radius: 110px !important;
+    padding-bottom: 30px !important;
+    padding: 45px 0px !important;
+    font-size: 25px !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.5) !important;
+
+}
+
+.btn_redondo.pulse::before{
+    background-color: #b83b14;
+}
+
+.margem-cima{
+    width: auto;
+    margin: 0px;
+    padding: 5px 0 !important;
+}
+
+.font-tamanho{
+    font-size: 135px;
+    margin: 0px 0px;
+}
+
+p{
+    font-size: 24px;
+}
+
+.card-panel{
+    box-shadow: 0 8px 16px rgba(238,177,154,0.6) !important;
+}
+
+.botoes_nav{
+    display: flex;
+    justify-content:space-around ;
+}
+
+.estrela{
+    font-size: 15px;
+}
+
+.chefes{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.blocos{
+    width: auto;
+    height: auto;
+}
+
+ul{
+    display: flex;
+    flex-direction: column; 
+    font-size: 21px;
+}
+
+li{
+    padding-bottom: 20px ;
+}
